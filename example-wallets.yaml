@@ -1,0 +1,6 @@
+local-currency: USD # the fiat currency to display prices in
+input-format: sats # input/output can be "sats" (100M sats = 1 BTC) or "btc" (decimal bitcoins)
+wallets:
+  - name: An Exchange
+    type: exchange # the type can be anything, the string here will just be displayed
+    btc-amount: 5000 # what you write here depends on what input-format is set to

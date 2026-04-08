@@ -1,0 +1,10 @@
+[project]
+name = "bitview-cli"
+version = "0.1.0"
+description = "Visualize your sats"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = ["tabulate", "pyyaml", "requests"]
+
+[project.scripts]
+bitview = "main:main"
